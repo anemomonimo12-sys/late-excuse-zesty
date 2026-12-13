@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "Sorry I'm late — my alarm and I are in couples therapy, "
-    "and it chose today to set a boundary."
+    "Sorry I'm late — I boarded the wrong train so confidently that "
+    "three strangers followed me, and I couldn't abandon my disciples."
 )
 
 
