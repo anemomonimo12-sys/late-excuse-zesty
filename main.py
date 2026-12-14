@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "Sorry I'm late — I rehearsed this excuse in the mirror so long "
-    "that my reflection started giving me notes."
+    "Sorry I'm late; my alarm clock unionized overnight and negotiated "
+    "a later start time for both of us."
 )
 
 
