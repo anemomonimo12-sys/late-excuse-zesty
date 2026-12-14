@@ -1,6 +1,7 @@
 import os
 
-LINE = "Sorry I'm late — my houseplant staged an intervention about my screen time, and leaving mid-lecture felt rude."
+# one-line late excuse, polished
+LINE = "Sorry I'm late — my houseplant staged an intervention about my screen time, and walking out mid-lecture felt rude."
 
 
 def main() -> None:
