@@ -1,11 +1,6 @@
-"""Write one original one-line excuse for being late to /output/entry.txt."""
-
 import os
 
-LINE = (
-    "Sorry I'm late; my alarm clock unionized overnight and negotiated "
-    "a later start time for both of us."
-)
+LINE = "Sorry I'm late — my houseplant staged an intervention about my screen time, and leaving mid-lecture felt rude."
 
 
 def main() -> None:
